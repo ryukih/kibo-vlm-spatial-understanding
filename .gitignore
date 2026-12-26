@@ -1,0 +1,10 @@
+# This repository shares only the README (with its videos) for readers of the paper.
+#
+# The manuscript is managed outside this repository. A copy sits in this folder for
+# reference only and must never be committed, because the repository will be public.
+# The pattern covers the TeX source, the PDF, and any LaTeX by-products that share the
+# same base name (for example .aux, .log, .bbl, .synctex.gz).
+VLM-kibo-2026.*
+
+# Folder metadata that macOS Finder creates; it carries no content of the project.
+.DS_Store
