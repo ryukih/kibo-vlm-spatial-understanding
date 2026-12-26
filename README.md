@@ -165,6 +165,6 @@ _Video to be added._
 
 ## License
 
-Copyright (c) 2026 Dr. Ryuki HYODO
+Copyright (c) 2026 Dr. Ryuki HYODO, SpaceData Inc.
 
 The contents of this repository are released under the MIT License. See [LICENSE](LICENSE) for details.
