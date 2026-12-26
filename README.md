@@ -162,3 +162,9 @@ _Video to be added._
   note   = {Preprint}
 }
 ```
+
+## License
+
+Copyright (c) 2026 Dr. Ryuki HYODO
+
+The contents of this repository are released under the MIT License. See [LICENSE](LICENSE) for details.
