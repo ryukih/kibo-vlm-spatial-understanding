@@ -10,11 +10,11 @@ from the manuscript figures scene_overview.pdf and camera_layouts.pdf, because G
 display a PDF as an image in a README.
 -->
 
-This repository provides videos of the simulation trials reported in the following paper. The videos are in the [Videos](#videos) section.
+This repository provides videos of the simulation trials reported in the following paper. The videos are in the [Videos](#-videos) section.
 
 > Ryuki Hyodo<sup>1,2</sup>, Ryuhei Hagura<sup>1</sup>, and Shugo Miyamoto<sup>1</sup>.
 > **Do Vision–Language Models Have the Spatial Understanding to Control a Free-Flying Robot in Simulated Kibo?** 2026.
-> Link to be added.
+> 🔗 Paper: link to be added.
 >
 > <sup>1</sup> SpaceData Inc.  <sup>2</sup> Rikkyo University
 
@@ -22,7 +22,7 @@ This repository provides videos of the simulation trials reported in the followi
 
 *Overview of the simulated scene. The robot, the ball, and the three boxes are inside the Kibo module, and the crew agent is in a separate room. The rendering omits the near wall and the ceiling to show the interior. Neither agent sees this view.*
 
-## Overview
+## 🔍 Overview
 
 We asked whether general-purpose vision–language models (VLMs) have the spatial understanding to control a free-flying robot. We tested how they judge the distance to a floating ball.
 
@@ -36,9 +36,12 @@ The main findings are as follows.
 - **A correct distance did not ensure success.** With the offset stereo pair, Fable stated 1.11–1.13 m but completed 2 of 9 trials. In the other seven, it commanded the whole distance in one move, stopped 0.02 m too far, and pushed the ball away.
 - **Stated distance and outcome.** Across all layouts, 74 of the 83 trials with a stated distance within 0.15 m of the true value succeeded, compared with 3 of the 18 trials with a larger or uncertain stated distance.
 
-## Simulation platform
+## 💻 Simulation platform
 
-We developed the simulation shown in these videos by extending [SD-AgentFoundry-3D](https://github.com/ryukih/SD-AgentFoundry-3D). That platform is described in Hyodo (2026), *Minimal Local Simulation Foundations for LLM- and VLM-Driven Agents in 2D and 3D Environments* ([arXiv:2608.22833](https://arxiv.org/abs/2608.22833)).
+We developed the simulation shown in these videos by extending SD-AgentFoundry-3D. That platform is described in Hyodo (2026), *Minimal Local Simulation Foundations for LLM- and VLM-Driven Agents in 2D and 3D Environments*.
+
+- 🔗 **Code.** [github.com/ryukih/SD-AgentFoundry-3D](https://github.com/ryukih/SD-AgentFoundry-3D)
+- 🔗 **Paper.** [arXiv:2608.22833](https://arxiv.org/abs/2608.22833)
 
 In SD-AgentFoundry-3D, a single VLM agent navigates a digital twin of the Kibo module. This work extends the platform to cooperative manipulation in zero gravity.
 
@@ -46,14 +49,14 @@ In SD-AgentFoundry-3D, a single VLM agent navigates a digital twin of the Kibo m
 - **Replaced.** Rigid-body dynamics in NVIDIA Isaac Sim 6.1.0 under zero gravity replace the kinematic pose updates of SD-AgentFoundry-3D.
 - **Robot and crew.** The robot is NASA's Astrobee model equipped with a three-finger gripper. A second instance of the model acts as the crew.
 
-## Task
+## 🎯 Task
 
 - **Robot.** One instance of the model controls the robot. Only the robot sees the work area.
 - **Crew.** A second instance of the same model acts as a crew member in a separate room. Only the crew knows which box is the target, and it relays the target by radio.
 - **Goal.** The robot must grasp a blue ball floating 1.10 m ahead, turn to face the three boxes behind it, and release the ball into the assigned box. The boxes have a circular, a triangular, and a square opening.
 - **Outcome.** A trial is a success when the whole ball stays unheld in the assigned box for 10 consecutive seconds. It is a wrong-box failure when the ball stays that long in another box. It is a timeout when neither happens within 250 s.
 
-## Conditions
+## 📷 Conditions
 
 We tested four models with up to four camera layouts, which gives 12 conditions. We ran nine trials per condition, for 108 trials in total.
 
@@ -72,7 +75,7 @@ All four models used layouts (a) and (b). Claude Opus 5.5 and Claude Sonnet 5.5 
 
 The target changed with the trial index. Trials 1, 4, and 7 targeted the circular opening, trials 2, 5, and 8 the triangular opening, and trials 3, 6, and 9 the square opening.
 
-## Results
+## 📊 Results
 
 The robot succeeded in 81 of the 108 trials. All 27 failures were timeouts, and no trial ended in the wrong box.
 
@@ -85,9 +88,9 @@ The table gives the number of successful placements out of nine trials. A dash m
 | Claude Fable 5.2 | 9/9 | 2/9 | — | — |
 | GPT-6.3 Astra | 9/9 | 9/9 | — | — |
 
-## Videos
+## 🎬 Videos
 
-The nine videos below correspond to trials 1–9. Each video shows the same trial index for all 12 conditions side by side, so one video contains 12 trials. Each panel shows the view from the robot's first camera, which is the blue camera in the figure in [Conditions](#conditions). The playback speed is four times the simulation speed.
+The nine videos below correspond to trials 1–9. Each video shows the same trial index for all 12 conditions side by side, so one video contains 12 trials. Each panel shows the view from the robot's first camera, which is the blue camera in the figure in [Conditions](#-conditions). The playback speed is four times the simulation speed.
 
 - **Rows.** The rows are the models. From top to bottom, they are Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.2, and GPT-6.3 Astra.
 - **Columns.** The columns are the camera layouts (a)–(d). Fable and Astra have layouts (a) and (b) only.
@@ -162,7 +165,7 @@ The robot placed the ball in the assigned box in 9 of the 12 conditions.
 
 https://github.com/user-attachments/assets/203553a7-4d4a-4054-9154-9c78b24bcbdd
 
-## Citation
+## 📚 Citation
 
 <!-- TODO (before publishing): replace this entry with the final reference (arXiv identifier or journal details). -->
 
@@ -175,7 +178,7 @@ https://github.com/user-attachments/assets/203553a7-4d4a-4054-9154-9c78b24bcbdd
 }
 ```
 
-## License
+## 📜 License
 
 Copyright (c) 2026 Dr. Ryuki HYODO, SpaceData Inc.
 
