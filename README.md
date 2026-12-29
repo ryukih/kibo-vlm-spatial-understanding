@@ -5,8 +5,9 @@ DRAFT. Before publishing:
   1. Add the link to the paper below and complete the Citation section.
   2. Delete all comments like this one.
 
-The figure below is figures/scene_overview.png. It was converted from the manuscript figure
-scene_overview.pdf, because GitHub does not display a PDF as an image in a README.
+The two figures are figures/scene_overview.png and figures/camera_layouts.png. They were converted
+from the manuscript figures scene_overview.pdf and camera_layouts.pdf, because GitHub does not
+display a PDF as an image in a README.
 -->
 
 This repository provides videos of the simulation trials reported in the following paper. The videos are in the [Videos](#videos) section.
@@ -63,6 +64,10 @@ We tested four models with up to four camera layouts, which gives 12 conditions.
 | (c) Symmetric stereo | 2 | A parallel pair with the same 0.20 m baseline, centered on the gripper axis |
 | (d) Mast + wrist | 2 | The monocular camera and a wrist camera that views the fingers from above the palm |
 
+![Side views and top views of the four camera layouts (a)–(d) on the robot](figures/camera_layouts.png)
+
+*The four camera layouts in the table above. In each side view, a single bar on the dashed gripper axis represents all three fingers. Blue marks the first camera, orange the parallel right camera, and green the wrist camera. Arrows trace optical axes and shading indicates the fields of view schematically. In (b) and (c) the parallel cameras overlap in side view. In (d) the two axes overlap in top view.*
+
 All four models used layouts (a) and (b). Claude Opus 5.5 and Claude Sonnet 5.5 also used layouts (c) and (d).
 
 The target changed with the trial index. Trials 1, 4, and 7 targeted the circular opening, trials 2, 5, and 8 the triangular opening, and trials 3, 6, and 9 the square opening.
@@ -82,7 +87,7 @@ The table gives the number of successful placements out of nine trials. A dash m
 
 ## Videos
 
-The nine videos below correspond to trials 1–9. Each video shows the same trial index for all 12 conditions side by side, so one video contains 12 trials. Each panel shows the view from the robot's first camera. The playback speed is four times the simulation speed.
+The nine videos below correspond to trials 1–9. Each video shows the same trial index for all 12 conditions side by side, so one video contains 12 trials. Each panel shows the view from the robot's first camera, which is the blue camera in the figure in [Conditions](#conditions). The playback speed is four times the simulation speed.
 
 - **Rows.** The rows are the models. From top to bottom, they are Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.2, and GPT-6.3 Astra.
 - **Columns.** The columns are the camera layouts (a)–(d). Fable and Astra have layouts (a) and (b) only.
