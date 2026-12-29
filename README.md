@@ -14,6 +14,7 @@ This repository provides videos of the simulation trials reported in the followi
 
 > Ryuki Hyodo<sup>1,2</sup>, Ryuhei Hagura<sup>1</sup>, and Shugo Miyamoto<sup>1</sup>.
 > **Do Vision–Language Models Have the Spatial Understanding to Control a Free-Flying Robot in Simulated Kibo?** 2026.
+> 
 > 🔗 Paper: link to be added.
 >
 > <sup>1</sup> SpaceData Inc.  <sup>2</sup> Rikkyo University
