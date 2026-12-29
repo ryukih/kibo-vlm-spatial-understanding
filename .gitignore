@@ -6,5 +6,11 @@
 # same base name (for example .aux, .log, .bbl, .synctex.gz).
 VLM-kibo-2026.*
 
+# Local copies of the videos shown in the README. The README displays them from
+# GitHub attachment URLs (https://github.com/user-attachments/assets/...), because a
+# video file linked by a relative path does not appear as a player. Committing the
+# copies would add about 830 MB to the repository without changing what readers see.
+movies/
+
 # Folder metadata that macOS Finder creates; it carries no content of the project.
 .DS_Store

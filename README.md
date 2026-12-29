@@ -100,7 +100,7 @@ A video file that is committed to the repository and linked by a relative path d
 
 The robot placed the ball in the assigned box in 8 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/9daca276-62e7-4282-ba52-18027d497746
 
 ### Trial 2 — target: triangular opening
 
