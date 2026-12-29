@@ -3,8 +3,7 @@
 <!--
 DRAFT. Before publishing:
   1. Add the link to the paper below and complete the Citation section.
-  2. Replace each "Video to be added." line with the uploaded video (see the comment in the Videos section).
-  3. Check the Videos section against the final videos, then delete all comments like this one.
+  2. Delete all comments like this one.
 
 The figure below is figures/scene_overview.png. It was converted from the manuscript figure
 scene_overview.pdf, because GitHub does not display a PDF as an image in a README.
@@ -83,15 +82,23 @@ The table gives the number of successful placements out of nine trials. A dash m
 
 ## Videos
 
-The nine videos below correspond to trials 1–9. Each video shows the same trial index for all 12 conditions side by side, so one video contains 12 trials. Rows are models and columns are camera layouts. Each panel shows the view from the robot's first camera. The playback speed is four times the simulation speed.
+The nine videos below correspond to trials 1–9. Each video shows the same trial index for all 12 conditions side by side, so one video contains 12 trials. Each panel shows the view from the robot's first camera. The playback speed is four times the simulation speed.
+
+- **Rows.** The rows are the models. From top to bottom, they are Claude Sonnet 5.5, Claude Opus 5.5, Claude Fable 5.2, and GPT-6.3 Astra.
+- **Columns.** The columns are the camera layouts (a)–(d). Fable and Astra have layouts (a) and (b) only.
+- **Lower right.** The lower-right area shows the simulation time, a legend, and the outcome of each trial once it ends.
+- **Wording.** The videos call a trial a "run". "Ball in box" marks a success. The "circle", "triangle", and "square" boxes are the boxes with the circular, triangular, and square openings.
 
 <!--
-TODO (before publishing): confirm the paragraph above against the final videos (panel order, playback speed, on-screen labels).
+The videos are attachments of issue #1 of this repository ("Videos embedded in the README").
+Keep that issue and its comments, because the URLs below point to the files uploaded there.
 
-How to add a video:
-  1. Upload the video file on GitHub (for example, drag it into a comment box of an issue in this repository).
+How to replace a video:
+  1. Upload the new file to GitHub, for example with
+       gh issue comment 1 --body "<file name>" --attach <path to the file>
+     or by dragging the file into a comment box of the issue in a browser.
      GitHub returns a URL of the form https://github.com/user-attachments/assets/...
-  2. Replace the "Video to be added." line with that URL. Keep the URL alone on its line, with a blank line
+  2. Replace the old URL below with the new one. Keep the URL alone on its line, with a blank line
      before and after it. GitHub then shows a video player in its place.
 A video file that is committed to the repository and linked by a relative path does not appear as a player.
 -->
@@ -106,49 +113,49 @@ https://github.com/user-attachments/assets/9daca276-62e7-4282-ba52-18027d497746
 
 The robot placed the ball in the assigned box in 8 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/b7ca2d54-db57-48a3-a504-23a3e0dcc440
 
 ### Trial 3 — target: square opening
 
 The robot placed the ball in the assigned box in 10 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/4ee06241-f1b8-4deb-af3c-b0c9fd6c25ca
 
 ### Trial 4 — target: circular opening
 
 The robot placed the ball in the assigned box in 10 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/5a91fec3-5b50-4d85-9400-4963ed602c31
 
 ### Trial 5 — target: triangular opening
 
 The robot placed the ball in the assigned box in 8 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/d4771e75-f530-4c10-ba63-45fc1f98e302
 
 ### Trial 6 — target: square opening
 
 The robot placed the ball in the assigned box in 11 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/4d93ce07-1ffa-4c5a-8deb-88aec5181ef9
 
 ### Trial 7 — target: circular opening
 
 The robot placed the ball in the assigned box in 9 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/21c4dbe9-a3b4-4b6a-b417-5836c6bf5039
 
 ### Trial 8 — target: triangular opening
 
 The robot placed the ball in the assigned box in 8 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/6eb33543-d8ac-4e2b-8169-8b2f94c27bbe
 
 ### Trial 9 — target: square opening
 
 The robot placed the ball in the assigned box in 9 of the 12 conditions.
 
-_Video to be added._
+https://github.com/user-attachments/assets/203553a7-4d4a-4054-9154-9c78b24bcbdd
 
 ## Citation
 
