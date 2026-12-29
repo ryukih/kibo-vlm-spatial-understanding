@@ -10,7 +10,9 @@ from the manuscript figures scene_overview.pdf and camera_layouts.pdf, because G
 display a PDF as an image in a README.
 -->
 
-This repository provides videos of the simulation trials reported in the following paper. The videos are in the [Videos](#-videos) section.
+This repository provides videos of the simulation trials reported in the following paper. 
+
+📽️ The videos are in the [Videos](#-videos) section.
 
 > Ryuki Hyodo<sup>1,2</sup>, Ryuhei Hagura<sup>1</sup>, and Shugo Miyamoto<sup>1</sup>.
 > **Do Vision–Language Models Have the Spatial Understanding to Control a Free-Flying Robot in Simulated Kibo?** 2026.
