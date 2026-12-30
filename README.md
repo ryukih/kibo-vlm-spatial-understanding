@@ -183,6 +183,6 @@ https://github.com/user-attachments/assets/203553a7-4d4a-4054-9154-9c78b24bcbdd
 
 ## 📜 License
 
-Copyright (c) 2026 Dr. Ryuki HYODO, SpaceData Inc.
+Copyright (c) 2027 Dr. Ryuki HYODO, SpaceData Inc.
 
 The contents of this repository and the videos embedded in this README are released under the MIT License. See [LICENSE](LICENSE) for details.
