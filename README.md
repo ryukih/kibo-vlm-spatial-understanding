@@ -15,7 +15,7 @@ This repository provides videos of the simulation trials reported in the followi
 📽️ The videos are in the [Videos](#-videos) section.
 
 > Ryuki Hyodo<sup>1,2</sup>, Ryuhei Hagura<sup>1</sup>, and Shugo Miyamoto<sup>1</sup>.
-> **Do Vision–Language Models Have the Spatial Understanding to Control a Free-Flying Robot in Simulated Kibo?** 2026.
+> **Do Vision–Language Models Have the Spatial Understanding to Control a Free-Flying Robot in Simulated Kibo?** 2027.
 > 
 > 🔗 Paper: link to be added.
 >
@@ -173,10 +173,10 @@ https://github.com/user-attachments/assets/203553a7-4d4a-4054-9154-9c78b24bcbdd
 <!-- TODO (before publishing): replace this entry with the final reference (arXiv identifier or journal details). -->
 
 ```bibtex
-@misc{hyodo2026vlmkibo,
+@misc{hyodo2027vlmkibo,
   title  = {Do Vision--Language Models Have the Spatial Understanding to Control a Free-Flying Robot in Simulated Kibo?},
   author = {Hyodo, Ryuki and Hagura, Ryuhei and Miyamoto, Shugo},
-  year   = {2026},
+  year   = {2027},
   note   = {Preprint}
 }
 ```
