@@ -14,12 +14,15 @@ This repository provides videos of the simulation trials reported in the followi
 
 📽️ The videos are in the [Videos](#-videos) section.
 
-> Ryuki Hyodo<sup>1,2</sup>, Ryuhei Hagura<sup>1</sup>, and Shugo Miyamoto<sup>1</sup>.
+> Ryuki Hyodo<sup>1,2,3,4</sup>, Ryuhei Hagura<sup>1</sup>, and Shugo Miyamoto<sup>1</sup>.
 > **Do Vision–Language Models Have the Spatial Understanding to Control a Free-Flying Robot in Simulated Kibo?** 2027.
 > 
 > 🔗 Paper: link to be added.
 >
-> <sup>1</sup> SpaceData Inc.  <sup>2</sup> Rikkyo University
+> <sup>1</sup> SpaceData Inc.<br>
+> <sup>2</sup> Rikkyo University<br>
+> <sup>3</sup> ELSI / Science Tokyo<br>
+> <sup>4</sup> IPGP / Université Paris Cité
 
 ![Rendering of the simulated scene: the crew agent in a crew room, and the ball, the robot (Astrobee), and three boxes inside the Kibo module](figures/scene_overview.png)
 
